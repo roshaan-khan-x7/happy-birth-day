@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Surprise!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="party">
+
+    <div class="center">
+        <h1>🎉 HAPPY BIRTH DAY !!!🎉</h1>
+        <h2>May Your Life Be Filled With Love & Happiness 💖</h2>
+        <p>You are deeply appreciated and truly special.</p>
+        <h3>🎈 Have the Best Birthday Ever! 🎈</h3>
+    </div>
+<script>
+    const emojis = ["🎈", "🎉", "💖", "✨", "🎂"];
+
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+
+    setInterval(createHeart, 300);
+</script>
+
+<audio autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
